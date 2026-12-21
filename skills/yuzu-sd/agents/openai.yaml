@@ -1,0 +1,4 @@
+interface:
+  display_name: "柚子社风格 SD 小人"
+  short_description: "输入名字查官方造型，动漫图直转小人，真人照先动漫化再转二头身"
+  default_prompt: "用 $yuzu-sd 把我指定的角色画成《千恋＊万花》风格的透明底全身 SD 小人。"
